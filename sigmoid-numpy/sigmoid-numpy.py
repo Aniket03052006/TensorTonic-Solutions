@@ -5,11 +5,7 @@ def sigmoid(x: list | float) -> np.ndarray | float:
     Returns the sigmoid value for a scalar or each element of a list.
     """
     # Write code here
-    x = np.asarray(x)
-    result = 1 / (1 + np.exp(-x))
+    arr = np.array(x, dtype=float)
 
-    if result.ndim == 0:
-        return float(result)
-
-    return result
+    return 1/(1 + np.exp(-arr))
     pass
